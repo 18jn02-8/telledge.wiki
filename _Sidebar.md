@@ -1,1 +1,1 @@
-ドキュメント
+[To Home](wiki/Home/)
