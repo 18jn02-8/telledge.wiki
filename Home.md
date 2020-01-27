@@ -1,2 +1,9 @@
-Welcome to the telledge wiki!
-[To Sample](sample)
+## Telledgeドキュメント  
+これはTelledgeのドキュメントです。  
+プログラムの仕様や設計などをまとめています。  
+
+### 環境
+### 言語
+バックエンド：C#  
+フロントエンド：JavaScript
+  
